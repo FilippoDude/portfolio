@@ -7,6 +7,7 @@ import { usePathname } from "next/navigation";
 type NavigationButtonType = { name: string; link: string; customLink: boolean };
 const navigationButtons: NavigationButtonType[] = [
   { name: "Home", link: "/", customLink: false },
+  { name: "Experience", link: "/#experience", customLink: false },
   { name: "Projects", link: "/projects", customLink: false },
   { name: "3D Portfolio", link: "/3d", customLink: false },
   {

@@ -1,8 +1,8 @@
 "use client";
 import { useRef } from "react";
-import ScrollingCarousel from "./components/InfiniteSmartCarousel";
 import MainSection from "./components/sections/Main";
 import SkillsSection from "./components/sections/Skills";
+import ExperienceSection from "./components/sections/Experience";
 import ContactsButtons from "./components/ContactsButtons";
 import Laptop3d from "./components/Laptop3d";
 import Link from "next/link";
@@ -60,13 +60,8 @@ export default function Home() {
           ))}
         </div>
       </section>
-      {/*<section className="relative min-h-180 w-full h-screen overflow-hidden bg-[#0F101B] flex flex-col items-center justify-center ">
-          <div className="w-full flex flex-col items-center">
-          <h1 className="px-10 sm:px-0 font-raleway-sans text-5xl sm:text-6xl font-black text-white opacity-80">PAST EXPERIENCES</h1>
-          <ScrollingCarousel></ScrollingCarousel>
-          </div>
-      </section>
-      */}
+      <ExperienceSection />
+
       <section
         ref={aboutmeSectionRef}
         className="relative min-h-180 w-full h-fit md:h-screen overflow-hidden bg-[#17192A] flex flex-row items-center justify-center gap-120"
