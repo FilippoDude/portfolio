@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from "react";
 import { TechChips } from "../../projects/components/project-card";
 
+export const CV_PATH = "/Filippo_Grochala_CV.pdf";
+
 type Experience = {
   role: string;
   company: string;
@@ -109,6 +111,14 @@ const ExperienceSection = () => {
       <p className="text-xl mt-2 opacity-60 font-sans text-white text-center">
         Where I&apos;ve worked and what I&apos;ve built there.
       </p>
+      <a
+        href={CV_PATH}
+        target="_blank"
+        rel="noopener"
+        className="mt-6 font-sans font-bold text-lg bg-[#E49D53] hover:bg-[#D87B26] text-[#0F101B] px-5 py-3 rounded-2xl duration-200"
+      >
+        Download CV
+      </a>
       <ol className="relative mt-10 w-full max-w-200 border-l-2 border-[#ffffff20] ml-3 sm:ml-0">
         {experiences.map((exp, i) => (
           <li

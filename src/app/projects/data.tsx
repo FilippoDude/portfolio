@@ -22,6 +22,26 @@ export const projects: Project[] = [
     priority: 1,
   },
   {
+    slug: "simple-click-and-up",
+    name: "SimpleClickAndUp",
+    tagline: "A self-hosted task manager for small, trusted groups.",
+    description:
+      "A task manager you host yourself, with no public signup, subscriptions or analytics. Each space has its own tasks, finances and files, and an MCP endpoint lets Claude read and update them with your permissions.",
+    category: "Web",
+    tech: ["React", "TypeScript", "Vite", "Express", "SQLite", "MCP", "Docker"],
+    year: 2026,
+    highlights: [
+      "List, drag-and-drop board and calendar views, with subtasks, checklists and a server-side time tracker",
+      "Per-space finances with recurring payments, charts and CSV export",
+      "File manager with a rich-text document editor and in-browser PDF signing and page tools",
+      "Sensitive task data encrypted at rest (AES-256-GCM) and never exposed to AI tools",
+    ],
+    github: "SimpleClickAndUpPub",
+    projectLink: `${GITHUB}/SimpleClickAndUpPub`,
+    // Between Copypaste (1) and Widgets Crate (2)
+    priority: 1.5,
+  },
+  {
     slug: "widgets-crate",
     name: "Widgets Crate",
     tagline: "An Android app full of home screen widgets.",
