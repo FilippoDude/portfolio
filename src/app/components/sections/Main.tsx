@@ -95,7 +95,7 @@ const MainSection = ({
       className={`min-h-180 h-screen w-screen flex items-center justify-center flex-row relative gap-10`}
     >
       <div
-        className={`h-fit z-10 px-10 xl:pl-0 transition-all duration-1000 ease-in-out transform ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
+        className={`h-fit z-10 px-10 xl:pl-0 transition-all duration-1000 ease-in-out motion-reduce:transition-none transform ${isVisible ? "translate-y-0" : "translate-y-10"}`}
       >
         <div className="relative">
           <h1
@@ -114,10 +114,10 @@ const MainSection = ({
         <div className="mt-2 relative w-full flex flex-col items-center sm:items-start">
           <div ref={subtitleRef} className="relative opacity-50 ">
             <p className="absolute text-3xl w-80 sm:w-fit text-center sm:text-left sm:text-3xl opacity-70 font-sans text-white blur-xs select-none">
-              Web and Mobile Developer since 2020
+              Front-end Developer & 3D Artist
             </p>
             <p className="text-3xl w-80 sm:w-fit text-center sm:text-left sm:text-3xl opacity-70 font-sans text-white">
-              Web and Mobile Developer since 2020
+              Front-end Developer & 3D Artist
             </p>
           </div>
           <div>
@@ -143,7 +143,7 @@ const MainSection = ({
               <span className="opacity-80">, and my </span>
               <button
                 onClick={() =>
-                  (window.location.href = "https://github.com/FilippoDude")
+                  (window.location.href = "/projects")
                 }
                 className="group cursor-pointer text-[#425173]"
               >

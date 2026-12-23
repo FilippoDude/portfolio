@@ -26,18 +26,20 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://filippodude.com"),
-  title: "Filippo's Portfolio",
-  description: "A website containing most of the info about me!",
+  title: "Filippo Grochala · Front-end Developer & 3D Artist",
+  description:
+    "Filippo Grochala, front-end developer (React, Next.js, Angular) and 3D artist, based in Sicily, Italy.",
   openGraph: {
-    title: "Filippo's Portfolio",
-    description: "A website containing most of the info about me!",
+    title: "Filippo Grochala · Front-end Developer & 3D Artist",
+    description:
+    "Filippo Grochala, front-end developer (React, Next.js, Angular) and 3D artist, based in Sicily, Italy.",
     url: "/",
     siteName: "Filippo's Portfolio",
     images: [
       {
         url: "/logo.jpg",
-        width: 1200,
-        height: 630,
+        width: 640,
+        height: 640,
         alt: "Filippo's Logo",
       },
     ],

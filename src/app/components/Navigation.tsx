@@ -15,13 +15,13 @@ const navigationButtons: NavigationButtonType[] = [
     link: "https://copypaste.filippodude.com",
     customLink: true,
   },
-  { name: "3d Laptop", link: "/cool", customLink: false },
+  { name: "3D Laptop", link: "/cool", customLink: false },
   {
     name: "Widgets Crate",
     link: "https://widgetscrate.filippodude.com/download",
     customLink: true,
   },
-  { name: "3D Game Demo", link: "/game", customLink: false },
+  { name: "2D Platformer", link: "/game", customLink: false },
 ];
 const NavigationMenu = ({
   innerRef,

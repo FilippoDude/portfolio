@@ -28,7 +28,7 @@ const experiences: Experience[] = [
       "Built the Polaris training site from the studio's designs.",
     ],
     tech: ["React", "TypeScript", "Next.js", "Tailwind", "GSAP"],
-    link: "https://polaristraining.filippodude.com",
+    link: "https://polariscreative.studio",
   },
   {
     role: "Full-stack Contributor (volunteer)",
@@ -68,7 +68,7 @@ const experiences: Experience[] = [
   },
   {
     role: "Freelance Web & Bot Developer",
-    company: "Fiverr and private clients",
+    company: "Freelance clients",
     place: "Remote",
     period: "Mar 2025 – Feb 2026",
     points: [
@@ -124,7 +124,7 @@ const ExperienceSection = () => {
           <li
             key={exp.company}
             style={{ transitionDelay: `${i * 80}ms` }}
-            className={`relative pl-6 sm:pl-8 pb-8 last:pb-0 duration-500 transition-all ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
+            className={`relative pl-6 sm:pl-8 pb-8 last:pb-0 duration-500 transition-all motion-reduce:transition-none ${isVisible ? "translate-y-0" : "translate-y-4"}`}
           >
             <span
               className={`absolute -left-2.25 top-6 w-4 h-4 rounded-full border-2 border-[#131522] ${exp.current ? "bg-[#E49D53]" : "bg-[#425173]"}`}

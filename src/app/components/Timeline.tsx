@@ -130,7 +130,7 @@ const Timeline = forwardRef((_, ref) => {
             <ArrowWithText text="29 July 2024"/>
             <Milestone text="Trinity B2.1 Certification" highlighted={false} callback={undefined}/>
             <ArrowWithText text="May of 2024"/>
-            <Milestone text="Started doing freelance work" highlighted={false} callback={() => window.location.href = 'https://www.fiverr.com/s/5rQzmWz'}/>
+            <Milestone text="Started doing freelance work" highlighted={false} callback={undefined}/>
             <ArrowWithText text="2024"/>
             <Milestone text="Got past school selection in Olyciber" highlighted={false} callback={() => window.location.href = 'https://olicyber.it/'}/>
             <ArrowWithText text="December of 2023"/>

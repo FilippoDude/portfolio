@@ -2,7 +2,6 @@ import "./studio.css";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Space_Grotesk } from "next/font/google";
-import { ROBLOX_STORE } from "./data";
 
 // Headings in Space Grotesk; body text uses Manrope, which the root layout already loads
 const grotesk = Space_Grotesk({ variable: "--font-display", subsets: ["latin"] });
@@ -13,11 +12,11 @@ export const metadata: Metadata = {
     template: "%s · Filippo Grochala 3D",
   },
   description:
-    "Game-ready Roblox UGC gear and props, modelled in Blender and PBR textured in Substance Painter. Commissions open.",
+    "Game-ready props and avatar gear, modelled in Blender and PBR textured in Substance Painter. Commissions open.",
   openGraph: {
     title: "Filippo Grochala · 3D",
     description:
-      "Game-ready Roblox UGC gear and props, modelled in Blender and PBR textured in Substance Painter.",
+      "Game-ready props and avatar gear, modelled in Blender and PBR textured in Substance Painter.",
     url: "/3d",
     images: [{ url: "/3d/renders/hero.jpg", width: 1872, height: 624 }],
     type: "website",
@@ -50,14 +49,6 @@ export default function StudioLayout({
             <Link href="/3d#hire" className="py-1 text-(--muted) hover:text-(--fg) transition-colors">
               Commissions
             </Link>
-            <a
-              href={ROBLOX_STORE}
-              target="_blank"
-              rel="noopener"
-              className="py-1 text-(--muted) hover:text-(--fg) transition-colors"
-            >
-              Roblox store
-            </a>
             <Link href="/" className="py-1 text-(--muted) hover:text-(--fg) transition-colors">
               Developer portfolio
             </Link>

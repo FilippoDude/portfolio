@@ -85,7 +85,7 @@ export const projects: Project[] = [
     name: "Portfolio",
     tagline: "The website you're looking at right now.",
     description:
-      "My personal site, constantly being reworked. It mixes regular pages with 3D scenes: a Blender-modelled laptop, the 3D background on this page and a small platformer built entirely with React Three Fiber.",
+      "My personal site, constantly being reworked. It mixes regular pages with 3D scenes: a Blender-modelled laptop, a 3D portfolio with live models and a small platformer built entirely with React Three Fiber.",
     category: "3D",
     tech: ["Next.js", "TypeScript", "Three.js", "React Three Fiber", "GSAP", "Tailwind"],
     year: 2025,

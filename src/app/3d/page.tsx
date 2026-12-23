@@ -6,16 +6,10 @@ import { cutoutOf, getModel, models, ROBLOX_STORE } from "./data";
 
 const gear = models.filter((m) => m.section == "gear");
 const other = models.filter((m) => m.section == "other");
-// The three strongest pieces, from the best-selling lines
-const heroModels = ["jmp-plate-carrier", "nox-tactical-helmet", "hazmat-mask"].map(
+// One prop from the gym pack between two of the strongest gear pieces
+const heroModels = ["jmp-plate-carrier", "gym-bench-rack", "nox-tactical-helmet"].map(
   (slug) => getModel(slug)!,
 );
-
-const stats = [
-  { value: "28", label: "Published Roblox items" },
-  { value: "530+", label: "Store favorites" },
-  { value: "169", label: "Best seller favorites" },
-];
 
 const offers = [
   { label: "Hat / mask", price: "from $30" },
@@ -66,24 +60,14 @@ export default function StudioHome() {
 
       <div className="grid grid-cols-1 items-start gap-8 pt-10 pb-2 md:grid-cols-[1.3fr_1fr]">
         <h1 className="font-display m-0 text-[clamp(2.25rem,4.6vw,3.4rem)] leading-[1.05] font-bold uppercase text-balance">
-          Game-ready gear, <span className="text-(--accent)">PBR</span> textured
+          Game-ready props, <span className="text-(--accent)">PBR</span> textured
         </h1>
         <div>
           <p className="m-0 max-w-[52ch] text-(--muted)">
-            I&apos;m Filippo, a 3D artist and developer. I make Roblox UGC
-            accessories and game props in Blender and Substance Painter, mostly
-            tactical, SCP and military roleplay gear.
+            I&apos;m Filippo, a 3D artist and developer. I make game props
+            and avatar gear in Blender and Substance Painter, low-poly and
+            ready to drop into an engine.
           </p>
-          <dl className="mt-4.5 mb-0 flex flex-wrap gap-7">
-            {stats.map((s) => (
-              <div key={s.label} className="flex flex-col-reverse">
-                <dt className="text-[0.78rem] uppercase tracking-[0.08em] text-(--muted)">
-                  {s.label}
-                </dt>
-                <dd className="font-display m-0 text-[1.6rem] tabular-nums">{s.value}</dd>
-              </div>
-            ))}
-          </dl>
         </div>
       </div>
 
@@ -118,11 +102,11 @@ export default function StudioHome() {
       <section aria-labelledby="work" className="my-24 scroll-mt-6">
         <SectionHead
           id="work"
-          title="Gear"
-          note="Low-poly avatar accessories with PBR maps. Open any piece to spin it in 3D."
+          title="Props & branding"
+          note="My gym equipment pack, plus models made for my own apps and sites. Open any piece to spin it in 3D."
         />
         <ul className="m-0 grid list-none grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-4.5 p-0">
-          {gear.map((m) => (
+          {other.map((m) => (
             <li key={m.slug} className="flex">
               <ModelCard model={m} />
             </li>
@@ -130,10 +114,14 @@ export default function StudioHome() {
         </ul>
       </section>
 
-      <section aria-labelledby="other" className="my-24">
-        <SectionHead id="other" title="Props & branding" note="Models made for my own apps and sites." />
+      <section aria-labelledby="gear" className="my-24">
+        <SectionHead
+          id="gear"
+          title="Gear"
+          note="Low-poly avatar accessories with PBR maps."
+        />
         <ul className="m-0 grid list-none grid-cols-[repeat(auto-fill,minmax(260px,1fr))] gap-4.5 p-0">
-          {other.map((m) => (
+          {gear.map((m) => (
             <li key={m.slug} className="flex">
               <ModelCard model={m} />
             </li>
@@ -166,9 +154,8 @@ export default function StudioHome() {
             </li>
             <li>
               <a href={ROBLOX_STORE} target="_blank" rel="noopener">
-                My Roblox store
+                Roblox store
               </a>
-              , with all 28 published items
             </li>
           </ul>
         </div>

@@ -38,12 +38,6 @@ export default function ModelCard({ model }: { model: Model3d }) {
               {model.tris.toLocaleString("en-US")}
             </dd>
           </div>
-          {model.store ? (
-            <div className="flex justify-between gap-3 text-[0.82rem]">
-              <dt className="text-[0.72rem] uppercase tracking-[0.08em] text-(--muted)">Store</dt>
-              <dd className="font-spec m-0 text-right">{model.store}</dd>
-            </div>
-          ) : null}
         </dl>
       </div>
     </article>

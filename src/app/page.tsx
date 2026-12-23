@@ -10,7 +10,7 @@ import Link from "next/link";
 const threeDProjects = [
   {
     name: "3D Portfolio",
-    description: "Roblox UGC gear and props, viewable in 3D.",
+    description: "Game props and gear, viewable in 3D.",
     link: "/3d",
   },
   {
@@ -19,8 +19,8 @@ const threeDProjects = [
     link: "/cool",
   },
   {
-    name: "3D Game Demo",
-    description: "Small platformer built with React Three Fiber.",
+    name: "2D Platformer",
+    description: "2D platformer built with React Three Fiber.",
     link: "/game",
   },
 ];
@@ -74,18 +74,19 @@ export default function Home() {
             About me
           </h1>
           <p className="text-xl mt-2 opacity-80 font-sans text-white">
-            Hi, I&apos;m a developer based in Italy that focuses mainly on web
-            and app development. Most of my life has been focused around IT
+            Hi, I&apos;m Filippo, a front-end developer based in Sicily. I work
+            with Polaris Creative Studio, contribute to TachyonsLab and study
+            Engineering at the University of Catania.
           </p>
           <div className="w-10/12 mt-2 h-0.5 bg-white opacity-60 rounded-2xl"></div>
           <p className="text-xl mt-2 opacity-80 font-sans text-white">
-            I&apos;ve worked with clients in the past on web and Telegram bot
-            projects, both from Fiverr and privately.
+            I build web apps, Android apps and 3D models, and I&apos;ve worked
+            with international clients on web and Telegram bot projects.
           </p>
           <div className="w-10/12 mt-2 h-0.5 bg-white opacity-60 rounded-2xl"></div>
           <p className="text-xl mt-2 opacity-80 font-sans text-white">
-            Outside of development I also like going to the gym, gaming, and
-            doing 3d models.
+            I&apos;m available for freelance projects and part-time remote
+            front-end work.
           </p>
 
           <div className="flex flex-row gap-4 items-center">
