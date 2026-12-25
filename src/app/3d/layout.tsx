@@ -18,7 +18,6 @@ export const metadata: Metadata = {
     description:
       "Game-ready props and avatar gear, modelled in Blender and PBR textured in Substance Painter.",
     url: "/3d",
-    images: [{ url: "/3d/renders/hero.jpg", width: 1872, height: 624 }],
     type: "website",
   },
 };

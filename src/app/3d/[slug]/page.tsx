@@ -16,11 +16,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const model = getModel((await params).slug);
   if (!model) return {};
+  // Some models share a name, so the variant keeps titles unique
+  const title = `${model.name}, ${model.variant}`;
   return {
-    title: model.name,
+    title,
     description: model.description,
     openGraph: {
-      title: `${model.name} · Filippo Grochala 3D`,
+      title: `${title} · Filippo Grochala 3D`,
+      url: "./",
       description: model.description,
       images: [{ url: model.render, width: model.renderWidth, height: model.renderHeight }],
     },

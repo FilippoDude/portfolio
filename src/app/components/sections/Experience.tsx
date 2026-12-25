@@ -105,9 +105,9 @@ const ExperienceSection = () => {
       id="experience"
       className="relative w-full h-fit py-20 bg-[#131522] flex flex-col items-center px-4 sm:px-10"
     >
-      <h1 className="font-raleway-sans text-5xl sm:text-6xl font-black text-white opacity-80">
+      <h2 className="font-raleway-sans text-5xl sm:text-6xl font-black text-white opacity-80">
         Experience
-      </h1>
+      </h2>
       <p className="text-xl mt-2 opacity-60 font-sans text-white text-center">
         Where I&apos;ve worked and what I&apos;ve built there.
       </p>
@@ -132,9 +132,9 @@ const ExperienceSection = () => {
             <div className="rounded-2xl bg-[#17192A] border border-[#ffffff10] hover:border-[#E49D5360] duration-200 px-6 py-5 flex flex-col gap-3">
               <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-1">
                 <div>
-                  <h2 className="font-raleway-sans font-bold text-white text-xl sm:text-2xl">
+                  <h3 className="font-raleway-sans font-bold text-white text-xl sm:text-2xl">
                     {exp.role}
-                  </h2>
+                  </h3>
                   <p className="text-white opacity-70">
                     {exp.link ? (
                       <a

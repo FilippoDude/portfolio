@@ -6,6 +6,7 @@ import ExperienceSection from "./components/sections/Experience";
 import ContactsButtons from "./components/ContactsButtons";
 import Laptop3d from "./components/Laptop3d";
 import Link from "next/link";
+import { BIO } from "./site";
 
 const threeDProjects = [
   {
@@ -36,9 +37,9 @@ export default function Home() {
       ></MainSection>
       <SkillsSection externalRef={skillsSectionRef}></SkillsSection>
       <section className="relative w-full h-fit py-20 bg-[#0F101B] flex flex-col items-center px-10">
-        <h1 className="font-raleway-sans text-5xl sm:text-6xl font-black text-white opacity-80">
+        <h2 className="font-raleway-sans text-5xl sm:text-6xl font-black text-white opacity-80">
           3D
-        </h1>
+        </h2>
         <p className="text-xl mt-2 opacity-60 font-sans text-white text-center">
           Small experiments made with Three.js, React Three Fiber and Blender.
         </p>
@@ -70,18 +71,14 @@ export default function Home() {
           <Laptop3d />
         </div>
         <div className=" px-10 py-10 rounded-2xl flex flex-col w-225 z-10">
-          <h1 className="font-raleway-sans text-6xl font-black text-white">
+          <h2 className="font-raleway-sans text-6xl font-black text-white">
             About me
-          </h1>
-          <p className="text-xl mt-2 opacity-80 font-sans text-white">
-            Hi, I&apos;m Filippo, a front-end developer based in Sicily. I work
-            with Polaris Creative Studio, contribute to TachyonsLab and study
-            Engineering at the University of Catania.
-          </p>
+          </h2>
+          <p className="text-xl mt-2 opacity-80 font-sans text-white">{BIO}</p>
           <div className="w-10/12 mt-2 h-0.5 bg-white opacity-60 rounded-2xl"></div>
           <p className="text-xl mt-2 opacity-80 font-sans text-white">
-            I build web apps, Android apps and 3D models, and I&apos;ve worked
-            with international clients on web and Telegram bot projects.
+            I work with Polaris Creative Studio, contribute to TachyonsLab and
+            have built web and Telegram bot projects for international clients.
           </p>
           <div className="w-10/12 mt-2 h-0.5 bg-white opacity-60 rounded-2xl"></div>
           <p className="text-xl mt-2 opacity-80 font-sans text-white">

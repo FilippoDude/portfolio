@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { CustomEase } from "gsap/CustomEase";
@@ -26,7 +27,7 @@ const MainSection = ({
   aboutmeRef: React.Ref<HTMLElement | null>;
 }) => {
   const titleBlurRef = useRef<HTMLHeadingElement | null>(null);
-  const titleRef = useRef<HTMLHeadingElement | null>(null);
+  const titleRef = useRef<HTMLSpanElement | null>(null);
   const subtitleRef = useRef<HTMLParagraphElement | null>(null);
   const timelineRef = useRef<{ toggleVisibility: () => void } | null>(null);
   const ref = useRef<HTMLDivElement | null>(null);
@@ -98,12 +99,13 @@ const MainSection = ({
         className={`h-fit z-10 px-10 xl:pl-0 transition-all duration-1000 ease-in-out motion-reduce:transition-none transform ${isVisible ? "translate-y-0" : "translate-y-10"}`}
       >
         <div className="relative">
-          <h1
+          <span
             ref={titleRef}
+            aria-hidden
             className="select-none absolute text-center sm:text-left text-7xl sm:text-8xl font-raleway-sans font-bold text-white blur-xs opacity-0"
           >
             Filippo Grochala
-          </h1>
+          </span>
           <h1
             ref={titleBlurRef}
             className="text-center sm:text-left text-7xl sm:text-8xl font-raleway-sans font-bold text-[#FFFFFF20]"
@@ -113,7 +115,7 @@ const MainSection = ({
         </div>
         <div className="mt-2 relative w-full flex flex-col items-center sm:items-start">
           <div ref={subtitleRef} className="relative opacity-50 ">
-            <p className="absolute text-3xl w-80 sm:w-fit text-center sm:text-left sm:text-3xl opacity-70 font-sans text-white blur-xs select-none">
+            <p aria-hidden className="absolute text-3xl w-80 sm:w-fit text-center sm:text-left sm:text-3xl opacity-70 font-sans text-white blur-xs select-none">
               Front-end Developer & 3D Artist
             </p>
             <p className="text-3xl w-80 sm:w-fit text-center sm:text-left sm:text-3xl opacity-70 font-sans text-white">
@@ -141,15 +143,13 @@ const MainSection = ({
                 <div className="group-hover:w-full h-0.5 w-0 bg-[#D87B26] duration-100"></div>
               </button>
               <span className="opacity-80">, and my </span>
-              <button
-                onClick={() =>
-                  (window.location.href = "/projects")
-                }
-                className="group cursor-pointer text-[#425173]"
+              <Link
+                href="/projects"
+                className="group inline-block text-[#425173]"
               >
                 projects
                 <div className="group-hover:w-full h-0.5 w-0 bg-[#425173] duration-100"></div>
-              </button>
+              </Link>
             </p>
           </div>
         </div>
@@ -159,16 +159,19 @@ const MainSection = ({
               <img
                 className="h-10"
                 src="https://skillicons.dev/icons?i=angular,react,nodejs,typescript"
+                alt="Angular, React, Node.js, TypeScript"
               ></img>
               <div className="hidden sm:flex min-w-0.5 h-10 bg-white opacity-70" />
               <img
                 className="h-10"
                 src="https://skillicons.dev/icons?i=androidstudio,flutter,kotlin"
+                alt="Android Studio, Flutter, Kotlin"
               ></img>
               <div className="hidden sm:flex min-w-0.5 h-10 bg-white opacity-70" />
               <img
                 className="h-10"
                 src="https://skillicons.dev/icons?i=git,docker"
+                alt="Git, Docker"
               ></img>
             </div>
             <Image
@@ -178,21 +181,20 @@ const MainSection = ({
               width={40}
               height={0}
             />
-            <button
-              onClick={() =>
-                (window.location.href = "https://t.me/FIlippodude")
-              }
-              className="relative mt-2 md:mt-0 font-sans font-bold text-2xl bg-[#17192A] text-white px-4 h-16 rounded-2xl duration-200 hover:opacity-90 cursor-grab opacity-50"
+            <a
+              href="https://t.me/FIlippodude"
+              rel="me"
+              className="relative mt-2 md:mt-0 flex items-center font-sans font-bold text-2xl bg-[#17192A] text-white px-4 h-16 rounded-2xl duration-200 hover:opacity-90 cursor-grab opacity-50"
             >
               SOCIALS
               <Image
                 className="absolute -top-3 -right-3"
                 src="lamp.svg"
-                alt="Lamp"
+                alt=""
                 width={30}
                 height={0}
               ></Image>
-            </button>
+            </a>
             <a
               href={CV_PATH}
               target="_blank"

@@ -36,6 +36,26 @@ export const projects: Project[] = [
       "File manager with a rich-text document editor and in-browser PDF signing and page tools",
       "Sensitive task data encrypted at rest (AES-256-GCM) and never exposed to AI tools",
     ],
+    previewImage: "/simpleclickandup/board.webp",
+    gallery: [
+      {
+        src: "/simpleclickandup/board.webp",
+        alt: "SimpleClickAndUp board view with tasks in four status columns",
+      },
+      {
+        src: "/simpleclickandup/list.webp",
+        alt: "SimpleClickAndUp list view grouped by status",
+      },
+      {
+        src: "/simpleclickandup/task.webp",
+        alt: "A SimpleClickAndUp task with subtasks and a checklist",
+      },
+      {
+        src: "/simpleclickandup/finance.webp",
+        alt: "SimpleClickAndUp finance view with a 12-month chart and recurring payments",
+      },
+    ],
+    caseStudy: "/projects/simpleclickandup",
     github: "SimpleClickAndUpPub",
     projectLink: `${GITHUB}/SimpleClickAndUpPub`,
     // Between Copypaste (1) and Widgets Crate (2)

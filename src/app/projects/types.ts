@@ -22,6 +22,8 @@ export interface Project {
   github?: string;
   projectLink?: string;
   demoLink?: string;
+  // Path of the project's own page
+  caseStudy?: string;
   featured?: boolean;
   // Shown in the smaller "Earlier work" list instead of the main grid
   archived?: boolean;

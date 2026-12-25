@@ -11,7 +11,7 @@ const GamePage = () => {
             </div>
             <div className="mt-2 flex flex-col gap-2 items-center">
                 <p className="text-white">Press space or click to jump</p>
-                <p className="text-white">2D platformer built with React Three Fiber, <a className="text-purple-800" href="https://github.com/FilippoDude/portfolio">see code here</a></p>
+                <h1 className="text-white">2D platformer built with React Three Fiber, <a className="text-purple-800" href="https://github.com/FilippoDude/portfolio">see code here</a></h1>
                 <p className="text-white">Code written 99% by me {"<"}3</p>
             </div>
         </div>

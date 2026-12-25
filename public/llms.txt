@@ -1,0 +1,28 @@
+# Filippo Grochala
+
+> Filippo Grochala is a front-end developer and 3D artist from Sicily, Italy, studying Engineering at the University of Catania. He builds web and Android apps (React, Next.js, Angular, Flutter) and 3D assets for Roblox.
+
+He is available for freelance projects and part-time remote front-end work, in English or Italian.
+
+## Skills
+
+- Web: TypeScript, React, Next.js, Angular, Node.js, Express, Tailwind, GSAP, Three.js
+- Mobile: Flutter, Dart, Kotlin (Android)
+- 3D: Blender, Substance Painter, Roblox Studio
+
+## Projects
+
+- [SimpleClickAndUp](https://filippodude.com/projects/simpleclickandup): a self-hosted task manager for small, trusted groups, with an MCP endpoint for Claude
+- [Copypaste](https://copypaste.filippodude.com): share text between devices in real time, no account needed
+- [Widgets Crate](https://widgetscrate.filippodude.com): an Android app full of home screen widgets
+- [3D portfolio](https://filippodude.com/3d): game-ready props and avatar gear, viewable in 3D
+- [3D laptop](https://filippodude.com/cool): modelled in Blender, animated with GSAP
+- [2D platformer](https://filippodude.com/game): a browser game built with React Three Fiber
+- [All projects](https://filippodude.com/projects)
+
+## Contact
+
+- Email: filippogrochala@gmail.com
+- GitHub: https://github.com/FilippoDude
+- LinkedIn: https://www.linkedin.com/in/filippo-grochala-33b540363
+- CV: https://filippodude.com/Filippo_Grochala_CV.pdf

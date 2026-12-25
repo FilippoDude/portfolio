@@ -1,3 +1,6 @@
+"use client";
+
+import Link from "next/link";
 import { Project } from "../types";
 
 export function formatUpdated(date?: Date) {
@@ -76,7 +79,16 @@ export function TechChips({
 
 export function ProjectLinks({ project }: { project: Project }) {
   return (
-    <div className="flex flex-row gap-2">
+    <div className="flex flex-row flex-wrap gap-2">
+      {project.caseStudy ? (
+        <Link
+          href={project.caseStudy}
+          onClick={(e) => e.stopPropagation()}
+          className="text-sm bg-[#E49D53] hover:bg-[#D87B26] duration-100 text-white px-3 py-2 rounded-md"
+        >
+          Case study
+        </Link>
+      ) : null}
       {project.projectLink ? (
         <a
           href={project.projectLink}
