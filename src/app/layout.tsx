@@ -33,6 +33,7 @@ export const metadata: Metadata = {
   // "./" is resolved against each page's own path, so every page gets its own canonical.
   // Title and description are left out of openGraph so each page's own ones are used.
   alternates: { canonical: "./" },
+  verification: { other: { "msvalidate.01": "AE1A172A00E23DDF0B325A0C049C9603" } },
   openGraph: {
     url: "./",
     siteName: "Filippo Grochala",
