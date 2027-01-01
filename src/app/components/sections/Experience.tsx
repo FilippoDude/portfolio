@@ -1,9 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { CV_PATH } from "../../cv/data";
 import { TechChips } from "../../projects/components/project-card";
-
-export const CV_PATH = "/Filippo_Grochala_CV.pdf";
 
 type Experience = {
   role: string;
@@ -42,14 +41,14 @@ const experiences: Experience[] = [
     tech: ["React", "Ionic", "TypeScript"],
   },
   {
-    role: "3D Artist & UGC Creator",
-    company: "Roblox (independent)",
+    role: "Freelance 3D Artist",
+    company: "Real-time assets",
     place: "Remote",
     period: "Jun 2025 – Present",
     current: true,
     points: [
-      "Designed, modelled, textured and published 28 avatar accessories: helmets, masks, armour, bags and layered clothing.",
-      "Low-poly, game-ready meshes with PBR textures; 2,800+ sales and 530+ favorites.",
+      "Hard-surface props and tactical gear, modelled in Blender with PBR texturing in Substance Painter.",
+      "Optimised low-poly models for real-time engines (Roblox).",
     ],
     tech: ["Blender", "Substance Painter", "Roblox Studio"],
     link: "/3d",

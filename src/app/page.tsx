@@ -6,23 +6,30 @@ import ExperienceSection from "./components/sections/Experience";
 import ContactsButtons from "./components/ContactsButtons";
 import Laptop3d from "./components/Laptop3d";
 import Link from "next/link";
+import Image from "next/image";
+import { cutoutOf, getModel, models } from "./3d/data";
 import { BIO } from "./site";
 
-const threeDProjects = [
-  {
-    name: "3D Portfolio",
-    description: "Game props and gear, viewable in 3D.",
-    link: "/3d",
-  },
+// Cutout renders shown in the featured card; the last two are hidden on phones
+const featuredModels = [
+  "goc-tactical-mask-5001",
+  "gym-bench-rack",
+  "jmp-plate-carrier",
+  "nox-tactical-helmet",
+].map((slug) => getModel(slug)!);
+
+const experiments = [
   {
     name: "3D Laptop",
     description: "Laptop modelled in Blender and animated with GSAP.",
     link: "/cool",
+    image: "/coolPreview.webp",
   },
   {
     name: "2D Platformer",
     description: "2D platformer built with React Three Fiber.",
     link: "/game",
+    image: "/gamePreview.webp",
   },
 ];
 
@@ -41,22 +48,74 @@ export default function Home() {
           3D
         </h2>
         <p className="text-xl mt-2 opacity-60 font-sans text-white text-center">
-          Small experiments made with Three.js, React Three Fiber and Blender.
+          Game-ready props and gear, plus web 3D experiments.
         </p>
-        <div className="mt-8 flex flex-col md:flex-row gap-4">
-          {threeDProjects.map((project) => (
+        <Link
+          href="/3d"
+          className="group mt-8 w-full max-w-5xl bg-[#17192A] rounded-2xl overflow-hidden duration-200 hover:bg-[#293247]"
+        >
+          <div className="grid grid-cols-2 md:grid-cols-4 items-center gap-2 px-4 sm:px-8 py-4 bg-[radial-gradient(circle_at_50%_40%,#5a6d97,#293247_75%)]">
+            {featuredModels.map((model, i) => (
+              <Image
+                key={model.slug}
+                src={cutoutOf(model)}
+                unoptimized
+                alt={`${model.name}, ${model.variant}`}
+                width={900}
+                height={900}
+                className={`w-full h-auto duration-300 group-hover:scale-105 motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${i > 1 ? "hidden md:block" : ""}`}
+              />
+            ))}
+          </div>
+          <div className="flex flex-col md:flex-row md:items-center justify-between gap-5 px-6 sm:px-8 py-6">
+            <div>
+              <h3 className="font-raleway-sans text-3xl font-bold text-white">
+                3D Portfolio
+              </h3>
+              <p className="mt-1 font-sans text-white opacity-70">
+                Props and gear you can spin in 3D, right in the browser.
+              </p>
+              <ul className="mt-3 flex flex-wrap gap-2 font-sans text-sm text-white">
+                {[`${models.length} models`, "PBR textures", "Optimised for real time"].map(
+                  (fact) => (
+                    <li key={fact} className="bg-[#00000050] px-2 py-1 rounded-md">
+                      {fact}
+                    </li>
+                  ),
+                )}
+              </ul>
+            </div>
+            <span className="shrink-0 text-center font-sans font-bold text-lg text-[#17192A] bg-[#E49D53] group-hover:bg-[#efb06d] duration-200 px-6 py-3 rounded-xl">
+              Open 3D portfolio
+            </span>
+          </div>
+        </Link>
+        <h3 className="mt-10 w-full max-w-5xl font-raleway-sans text-2xl font-bold text-white opacity-80">
+          Experiments
+        </h3>
+        <div className="mt-4 w-full max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-4">
+          {experiments.map((project) => (
             <Link
               key={project.link}
               href={project.link}
-              className="group w-80 bg-[#17192A] rounded-2xl px-6 py-6 flex flex-col gap-2 duration-200 hover:bg-[#425173d0]"
+              className="group flex items-center gap-4 bg-[#17192A] rounded-2xl p-3 duration-200 hover:bg-[#293247]"
             >
-              <p className="font-raleway-sans text-2xl font-bold text-white">
-                {project.name}
-              </p>
-              <p className="font-sans text-white opacity-70">
-                {project.description}
-              </p>
-              <div className="group-hover:w-full h-0.5 w-0 bg-[#E49D53] duration-100"></div>
+              <Image
+                src={project.image}
+                alt=""
+                width={720}
+                height={405}
+                sizes="176px"
+                className="w-32 sm:w-44 aspect-video object-cover rounded-lg"
+              />
+              <div>
+                <h4 className="font-raleway-sans text-xl font-bold text-white">
+                  {project.name}
+                </h4>
+                <p className="font-sans text-white opacity-70">
+                  {project.description}
+                </p>
+              </div>
             </Link>
           ))}
         </div>

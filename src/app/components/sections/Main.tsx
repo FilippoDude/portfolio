@@ -7,7 +7,7 @@ import { CustomEase } from "gsap/CustomEase";
 import { CustomBounce } from "gsap/CustomBounce";
 import { CustomWiggle } from "gsap/CustomWiggle";
 import Timeline from "../Timeline";
-import { CV_PATH } from "./Experience";
+import CvLink from "../../cv/cv-link";
 import { RoughEase, ExpoScaleEase, SlowMo } from "gsap/EasePack";
 
 gsap.registerPlugin(
@@ -115,11 +115,14 @@ const MainSection = ({
         </div>
         <div className="mt-2 relative w-full flex flex-col items-center sm:items-start">
           <div ref={subtitleRef} className="relative opacity-50 ">
-            <p aria-hidden className="absolute text-3xl w-80 sm:w-fit text-center sm:text-left sm:text-3xl opacity-70 font-sans text-white blur-xs select-none">
-              Front-end Developer & 3D Artist
+            <p
+              aria-hidden
+              className="absolute text-3xl w-80 sm:w-fit text-center sm:text-left sm:text-3xl opacity-70 font-sans text-white blur-xs select-none"
+            >
+              Full-stack Developer & 3D Artist
             </p>
             <p className="text-3xl w-80 sm:w-fit text-center sm:text-left sm:text-3xl opacity-70 font-sans text-white">
-              Front-end Developer & 3D Artist
+              Full-stack Developer & 3D Artist
             </p>
           </div>
           <div>
@@ -195,10 +198,7 @@ const MainSection = ({
                 height={0}
               ></Image>
             </a>
-            <a
-              href={CV_PATH}
-              target="_blank"
-              rel="noopener"
+            <CvLink
               className="relative mt-2 md:mt-0 flex items-center font-sans font-bold text-2xl bg-[#17192A] text-white px-4 h-16 rounded-2xl duration-200 hover:opacity-90 opacity-50"
             >
               CV
@@ -209,7 +209,7 @@ const MainSection = ({
                 width={30}
                 height={0}
               ></Image>
-            </a>
+            </CvLink>
           </div>
 
           {/*<button

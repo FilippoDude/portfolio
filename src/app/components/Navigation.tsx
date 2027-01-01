@@ -4,10 +4,12 @@ import gsap from "gsap";
 import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import CvLink from "../cv/cv-link";
 type NavigationButtonType = { name: string; link: string; customLink: boolean };
 const navigationButtons: NavigationButtonType[] = [
   { name: "Home", link: "/", customLink: false },
   { name: "Experience", link: "/#experience", customLink: false },
+  { name: "CV", link: "/cv", customLink: false },
   { name: "Projects", link: "/projects", customLink: false },
   { name: "3D Portfolio", link: "/3d", customLink: false },
   {
@@ -36,13 +38,14 @@ const NavigationMenu = ({
       className="w-screen md:w-70 h-full bg-[#42517340] backdrop-blur-2xl flex flex-col items-center pt-4 gap-1"
     >
       {navigationButtons.map((e, i) => {
+        const MenuLink = e.link == "/cv" ? CvLink : Link;
         return (
           <div
             className="relative max-w-9/10 w-9/10 py-2"
             onClick={hideMenu}
             key={i}
           >
-            <Link
+            <MenuLink
               href={e.link}
               key={i}
               className="cursor-pointer relative text-white z-60 flex items-center w-full h-full group"
@@ -68,7 +71,7 @@ const NavigationMenu = ({
                 <p className="pl-2 font-bold">{e.name}</p>
                 <div className="w-full min-h-0.5 h-0.5 bg-[#FFFFFFBB] rounded-2xl group-hover:bg-yellow-400 transition-colors duration-300"></div>
               </div>
-            </Link>
+            </MenuLink>
           </div>
         );
       })}
@@ -165,7 +168,7 @@ const NavigationButton = () => {
   return (
     <div
       ref={containerRef}
-      className="fixed w-full h-full z-60 left-0 top-0 pointer-events-none"
+      className="fixed w-full h-full z-60 left-0 top-0 pointer-events-none print:hidden"
     >
       <div
         ref={obscuratorRef}

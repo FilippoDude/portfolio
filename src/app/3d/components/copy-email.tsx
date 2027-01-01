@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { EMAIL } from "../data";
 
-export default function CopyEmail() {
+export function useCopyEmail() {
   const [status, setStatus] = useState<"idle" | "copied" | "failed">("idle");
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   useEffect(() => () => clearTimeout(timer.current), []);
@@ -17,6 +17,12 @@ export default function CopyEmail() {
     }
     timer.current = setTimeout(() => setStatus("idle"), 2000);
   };
+
+  return { status, copy };
+}
+
+export default function CopyEmail() {
+  const { status, copy } = useCopyEmail();
 
   return (
     <div className="mt-3.5 flex flex-wrap items-center gap-3">
